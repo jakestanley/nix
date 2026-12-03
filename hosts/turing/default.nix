@@ -54,7 +54,7 @@
     # pkgs.blender (currently broken)
     pkgs.cyberduck
     pkgs.claude-code
-    pkgs.chatgpt
+    pkgs.rustup # rustup + proxies for cargo, rustc, rustfmt, clippy, rust-analyzer, etc.
     pkgs.postman
     # pkgs.teams (login problems)
     pkgs.google-chrome
