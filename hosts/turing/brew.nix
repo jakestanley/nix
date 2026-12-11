@@ -38,7 +38,8 @@
       "godot"
       "claude"
       "gog-galaxy"
-      "microsoft-teams"
+      # Self-updating casks (auto_updates) are skipped by brew bundle unless greedy
+      { name = "microsoft-teams"; greedy = true; }
       "dropbox"
       "1password"
       "duplicate-file-finder"
@@ -52,7 +53,7 @@
       "spotify"
       "whatsapp"
       "windows-app"
-      "amazon-workspaces"
+      { name = "amazon-workspaces"; greedy = true; }
       "visual-studio-code"
       "obsidian"
       "obs"
